@@ -285,8 +285,33 @@ main {
   margin: 0;
 }
 
+.profile-layout {
+  display: grid;
+  gap: var(--space-lg);
+  align-items: start;
+}
+
+.profile-image {
+  margin: 0;
+}
+
+.profile-image img {
+  width: 100%;
+  max-height: 32rem;
+  border-radius: 0.35rem;
+  object-fit: cover;
+}
+
+.profile-layout p {
+  margin: 0;
+}
+
 /* One breakpoint for tablet and desktop layouts. */
 @media (min-width: 48rem) {
+  .profile-layout {
+    grid-template-columns: minmax(14rem, 0.75fr) minmax(18rem, 1.25fr);
+  }
+
   .container {
     width: min(100% - 3 * var(--space-lg), var(--container));
   }
