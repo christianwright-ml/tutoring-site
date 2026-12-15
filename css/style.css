@@ -439,6 +439,26 @@ main {
   margin: 0;
 }
 
+.map-frame {
+  width: 100%;
+  min-height: 18rem;
+  margin-top: var(--space-lg);
+  overflow: hidden;
+  border: 1px solid #d9d5ca;
+  background: var(--color-panel);
+}
+
+.map-frame iframe {
+  display: block;
+  width: 100%;
+  height: 22rem;
+  border: 0;
+}
+
+.map-link {
+  margin-bottom: 0;
+}
+
 /* One breakpoint for tablet and desktop layouts. */
 @media (min-width: 48rem) {
   .about-intro-layout {
