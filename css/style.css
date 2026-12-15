@@ -306,8 +306,152 @@ main {
   margin: 0;
 }
 
+.about-intro {
+  background: linear-gradient(135deg, var(--color-panel), var(--color-white));
+}
+
+.about-intro-layout {
+  display: grid;
+  align-items: center;
+  gap: var(--space-xl);
+}
+
+.profile-image img {
+  aspect-ratio: 4 / 3;
+  object-position: center;
+}
+
+.about-intro-copy {
+  max-width: 39rem;
+}
+
+.eyebrow,
+.card-label {
+  margin: 0 0 var(--space-xs);
+  color: var(--color-blue);
+  font-size: 0.8rem;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.about-intro-copy .section-heading,
+.about-prose .section-heading {
+  margin-bottom: var(--space-md);
+}
+
+.about-intro-copy p:not(.eyebrow),
+.about-prose p:not(.eyebrow) {
+  max-width: 68ch;
+}
+
+.lead {
+  color: var(--color-navy-dark);
+  font-size: clamp(1.2rem, 3vw, 1.45rem);
+  line-height: 1.45;
+}
+
+.text-link {
+  display: inline-flex;
+  gap: var(--space-xs);
+  align-items: center;
+  margin-top: var(--space-sm);
+  font-weight: 800;
+  text-decoration-thickness: 0.1em;
+  text-underline-offset: 0.2em;
+}
+
+.about-prose {
+  max-width: 49rem;
+}
+
+.about-prose > p:not(.eyebrow) {
+  margin-block: 0 var(--space-md);
+}
+
+.qualification-grid {
+  margin-top: var(--space-xl);
+}
+
+.qualification-grid .card h3 {
+  margin-bottom: var(--space-xs);
+}
+
+.qualification-grid .card p:last-child {
+  margin-bottom: 0;
+  color: var(--color-muted);
+}
+
+.approach-list {
+  margin: var(--space-xl) 0 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: approach;
+}
+
+.approach-list .card {
+  counter-increment: approach;
+}
+
+.approach-list .card::before {
+  display: block;
+  margin-bottom: var(--space-sm);
+  color: var(--color-gold-dark);
+  content: "0" counter(approach);
+  font-family: var(--font-heading);
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.approach-list .card h3 {
+  margin-bottom: var(--space-xs);
+}
+
+.approach-list .card p {
+  margin-bottom: 0;
+}
+
+.philosophy-panel {
+  padding: var(--space-lg);
+  border-left: 0.35rem solid var(--color-gold);
+  background: var(--color-panel);
+}
+
+.philosophy-panel > p:last-child {
+  margin-bottom: 0;
+}
+
+.contact-cta {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-md);
+}
+
+.contact-cta .section-heading {
+  margin-bottom: var(--space-xs);
+}
+
+.contact-cta p {
+  margin: 0;
+}
+
 /* One breakpoint for tablet and desktop layouts. */
 @media (min-width: 48rem) {
+  .about-intro-layout {
+    grid-template-columns: minmax(17rem, 0.8fr) minmax(22rem, 1.2fr);
+  }
+
+  .about-intro-layout .profile-image img {
+    aspect-ratio: 4 / 5;
+  }
+
+  .contact-cta {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+
   .profile-layout {
     grid-template-columns: minmax(14rem, 0.75fr) minmax(18rem, 1.25fr);
   }
