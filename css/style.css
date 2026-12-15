@@ -1,16 +1,16 @@
 :root {
-  --color-navy: #17324d;
-  --color-navy-dark: #0d2236;
-  --color-blue: #315f83;
-  --color-gold: #d9a441;
-  --color-gold-dark: #9b6910;
+  --color-navy: #263d38;
+  --color-navy-dark: #1b2c29;
+  --color-blue: #315b50;
+  --color-gold: #bd7951;
+  --color-gold-dark: #815033;
   --color-white: #fff;
-  --color-warm-white: #f8f7f2;
-  --color-panel: #edf3f7;
-  --color-text: #1f2933;
-  --color-muted: #52616b;
-  --font-body: system-ui, -apple-system, "Segoe UI", sans-serif;
-  --font-heading: Georgia, "Times New Roman", serif;
+  --color-warm-white: #f7f5ef;
+  --color-panel: #eeece4;
+  --color-text: #272d2a;
+  --color-muted: #555f59;
+  --font-body: "Avenir Next", Avenir, "Segoe UI", sans-serif;
+  --font-heading: "Palatino Linotype", "Book Antiqua", Palatino, Georgia, serif;
   --space-xs: 0.5rem;
   --space-sm: 0.75rem;
   --space-md: 1rem;
@@ -33,7 +33,7 @@ body {
   color: var(--color-text);
   font-family: var(--font-body);
   font-size: 1rem;
-  line-height: 1.6;
+  line-height: 1.7;
 }
 
 img,
@@ -92,7 +92,9 @@ a:hover {
   max-width: 14rem;
   color: var(--color-white);
   font-family: var(--font-heading);
-  font-size: 1.15rem;
+  font-size: 1.05rem;
+  font-weight: 700;
+  letter-spacing: 0.015em;
   line-height: 1.2;
   text-decoration: none;
 }
@@ -169,8 +171,8 @@ main {
 
 .hero {
   padding-block: var(--space-xl);
-  background: linear-gradient(135deg, var(--color-panel), var(--color-white));
-  border-bottom: 1px solid #d7e1e8;
+  background: var(--color-panel);
+  border-bottom: 1px solid #d7d2c7;
 }
 
 .hero h1 {
@@ -193,8 +195,8 @@ main {
   display: inline-block;
   min-height: 3rem;
   padding: 0.75rem 1.25rem;
-  border: 2px solid var(--color-navy);
-  border-radius: 0.25rem;
+  border: 1px solid var(--color-navy);
+  border-radius: 0.1rem;
   background: var(--color-navy);
   color: var(--color-white);
   font-weight: 800;
@@ -227,8 +229,8 @@ main {
 }
 
 .section-alt {
-  background: var(--color-white);
-  border-block: 1px solid #dfe5e9;
+  background: #f0eee8;
+  border-block: 1px solid #e1ded5;
 }
 
 .section-heading {
@@ -246,10 +248,9 @@ main {
 
 .card {
   padding: var(--space-lg);
-  border: 1px solid #ccd8df;
-  border-top: 0.35rem solid var(--color-gold);
-  border-radius: 0.35rem;
-  background: var(--color-white);
+  border: 1px solid #d9d5ca;
+  border-radius: 0.15rem;
+  background: #fbfaf6;
 }
 
 .card h3,
@@ -293,12 +294,14 @@ main {
 
 .profile-image {
   margin: 0;
+  max-width: 14rem;
 }
 
 .profile-image img {
   width: 100%;
-  max-height: 32rem;
-  border-radius: 0.35rem;
+  max-height: 20rem;
+  border: 1px solid #d9d5ca;
+  border-radius: 0.15rem;
   object-fit: cover;
 }
 
@@ -307,7 +310,7 @@ main {
 }
 
 .about-intro {
-  background: linear-gradient(135deg, var(--color-panel), var(--color-white));
+  background: var(--color-panel);
 }
 
 .about-intro-layout {
@@ -331,7 +334,7 @@ main {
   color: var(--color-blue);
   font-size: 0.8rem;
   font-weight: 800;
-  letter-spacing: 0.1em;
+  letter-spacing: 0.07em;
   text-transform: uppercase;
 }
 
@@ -413,7 +416,7 @@ main {
 
 .philosophy-panel {
   padding: var(--space-lg);
-  border-left: 0.35rem solid var(--color-gold);
+  border-left: 0.25rem solid var(--color-gold-dark);
   background: var(--color-panel);
 }
 
@@ -439,11 +442,16 @@ main {
 /* One breakpoint for tablet and desktop layouts. */
 @media (min-width: 48rem) {
   .about-intro-layout {
-    grid-template-columns: minmax(17rem, 0.8fr) minmax(22rem, 1.2fr);
+    grid-template-columns: minmax(14rem, 0.55fr) minmax(22rem, 1.45fr);
+    gap: clamp(2rem, 7vw, 5rem);
   }
 
   .about-intro-layout .profile-image img {
     aspect-ratio: 4 / 5;
+  }
+
+  .about-intro-layout .profile-image {
+    justify-self: end;
   }
 
   .contact-cta {
