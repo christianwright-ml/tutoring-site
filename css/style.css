@@ -435,6 +435,23 @@ main {
   margin-block: 0 var(--space-md);
 }
 
+.about-prose section + section {
+  margin-top: var(--space-xl);
+}
+
+.about-prose section h2 {
+  margin-bottom: var(--space-sm);
+  color: var(--color-navy-dark);
+  font-family: var(--font-heading);
+  font-size: clamp(1.35rem, 4vw, 1.8rem);
+  line-height: 1.2;
+}
+
+.small-text {
+  color: var(--color-muted);
+  font-size: 0.9rem;
+}
+
 .qualification-grid {
   margin-top: var(--space-xl);
 }
